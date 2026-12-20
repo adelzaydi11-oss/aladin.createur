@@ -1,0 +1,6 @@
+{
+  "name": "Lumina",
+  "description": "AI conversation and photo creator studio synced across your devices, with easy sharing to your phone.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

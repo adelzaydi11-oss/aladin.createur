@@ -1,0 +1,72 @@
+<resources>
+    <string name="app_name">Lumina</string>
+    <string name="app_tagline">AI conversation &amp; photo studio, synced across your devices.</string>
+    <string name="auth_feature_chat">Smart AI conversations with photo understanding</string>
+    <string name="auth_feature_studio">Create &amp; remix studio-grade AI photos</string>
+    <string name="auth_feature_devices">Synced across devices &amp; ready to send to your phone</string>
+    <string name="auth_sign_in_google">Sign in with Google</string>
+    <string name="auth_signing_in">Signing in…</string>
+
+    <string name="nav_chat">Chat</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_library">Devices</string>
+
+    <string name="chat_title">Conversations</string>
+    <string name="chat_new">New chat</string>
+    <string name="chat_empty_title">Start a luminous conversation</string>
+    <string name="chat_empty_subtitle">Ask anything, brainstorm photo concepts, or attach a picture to explore it together.</string>
+    <string name="chat_placeholder">Ask Lumina anything…</string>
+    <string name="chat_send">Send message</string>
+    <string name="chat_attach_photo">Attach photo</string>
+    <string name="chat_remove_attachment">Remove attached photo</string>
+    <string name="chat_share_message">Share message</string>
+    <string name="chat_copy_message">Copy message</string>
+    <string name="chat_copied">Copied to clipboard</string>
+    <string name="chat_create_photo">Create in Studio</string>
+    <string name="chat_share_thread">Share thread</string>
+    <string name="chat_delete_thread">Delete conversation</string>
+    <string name="chat_rename_thread">Rename conversation</string>
+    <string name="chat_thinking">Lumina is thinking…</string>
+    <string name="chat_back">Back to conversations</string>
+    <string name="chat_starter_1">Design a cinematic golden-hour portrait prompt</string>
+    <string name="chat_starter_2">Plan a weekend minimalist photo shoot</string>
+    <string name="chat_starter_3">Help me write a warm caption for my sunset shot</string>
+
+    <string name="studio_title">Photo Studio</string>
+    <string name="studio_subtitle">Imagine, refine, and send creations straight to your phone.</string>
+    <string name="studio_prompt_label">Describe your photo</string>
+    <string name="studio_prompt_placeholder">A sunlit glass greenhouse overlooking misty mountains at dawn…</string>
+    <string name="studio_style_label">Style</string>
+    <string name="studio_ratio_label">Aspect ratio</string>
+    <string name="studio_reference_add">Add reference photo to edit</string>
+    <string name="studio_reference_remove">Remove reference photo</string>
+    <string name="studio_reference_badge">Image-to-image edit active</string>
+    <string name="studio_generate">Create photo</string>
+    <string name="studio_generating">Creating photo (typically 30–60s)…</string>
+    <string name="studio_gallery_title">Your creations</string>
+    <string name="studio_empty_title">Your darkroom awaits</string>
+    <string name="studio_empty_subtitle">Describe a scene above or attach a reference photo to create your first Lumina artwork.</string>
+    <string name="studio_save_gallery">Save to Photos</string>
+    <string name="studio_saved_gallery">Saved to your device gallery in Pictures/Lumina</string>
+    <string name="studio_save_failed">Could not save photo to gallery</string>
+    <string name="studio_send_phone">Send / Share</string>
+    <string name="studio_edit_remix">Remix in Studio</string>
+    <string name="studio_regenerate">Generate on this device</string>
+    <string name="studio_synced_only">Synced from another device — tap to render here</string>
+    <string name="studio_delete_photo">Delete creation</string>
+
+    <string name="library_title">Devices &amp; Sync</string>
+    <string name="library_sync_active">Cloud sync active</string>
+    <string name="library_sync_desc">Conversations and photo prompts stay synced automatically across every phone and tablet signed in with your Google account.</string>
+    <string name="library_send_tip_title">Send creations to your phone</string>
+    <string name="library_send_tip_desc">Open any photo in Studio and tap Save to Photos or Send / Share to use Quick Share, Messages, WhatsApp, Email, or Drive.</string>
+    <string name="library_stat_chats">Conversations</string>
+    <string name="library_stat_photos">Photo creations</string>
+    <string name="library_share_summary">Share Lumina summary</string>
+    <string name="library_sign_out">Sign out</string>
+    <string name="library_delete_confirm_title">Delete this item?</string>
+    <string name="library_cancel">Cancel</string>
+    <string name="library_delete">Delete</string>
+    <string name="library_save">Save</string>
+    <string name="library_close">Close</string>
+</resources>
